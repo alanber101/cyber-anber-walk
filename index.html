@@ -1,1 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ممر السينما ثلاثي الأبعاد</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+  <div id="canvas-container"></div>
+  <button id="move-btn" type="button">تقدم للأمام</button>
 
+  <div id="content-modal" class="hidden">
+    <div class="modal-card">
+      <button id="close-modal" type="button">✕</button>
+      <div id="modal-media"></div>
+      <h2 id="modal-title"></h2>
+      <p id="modal-desc"></p>
+      <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer">فتح الرابط</a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
